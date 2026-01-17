@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h2 class="logo">Your<span>Name</span></h2>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Hi, I'm <span>Parvati</span></h1>
+    <p>Web Developer • Designer • Creator</p>
+    <button onclick="scrollToSection('contact')">Hire Me</button>
+  </div>
+  <img src="https://i.pinimg.com/originals/c8/4b/c2/c84bc241a6b09585543fc64c1f9448bd.jpg" class="hero-img" alt="Profile">
+</section>
+
+<!-- About -->
+<section id="about" class="section reveal">
+  <h2>About Me</h2>
+  <p>
+   Hello! I'm Self-taught web developer from Ambala City, Haryana, driven by creativity, curiosity, and the joy of turning ideas into real web experiences. I enjoy crafting clean, responsive, and user-friendly interfaces that bring designs to life. Every project I build is a chance to learn something new, solve problems smarter, and create something meaningful. Passionate about technology, design, and continuous improvement, I strive to grow a little every day—one line of code at a time.
+  </p>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section dark reveal">
+  <h2>Skills</h2>
+  <div class="skills-container">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">React</div>
+    <div class="skill">UI/UX</div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section reveal">
+  <h2>Projects</h2>
+  <div class="projects-container">
+    
+    <div class="project-card">
+      <img src="https://static.vecteezy.com/system/resources/previews/015/801/517/original/creative-fashion-logo-design-gold-sign-with-lettering-and-hanger-symbol-metallic-logotype-calligraphy-in-line-art-style-isolated-on-purple-background-vector.jpg" alt="">
+      <h3>FASHION ARRIVALS</h3>
+      <p>Modern personal portfolio design.</p>
+      <a href="https://your-project-link.com" target="_blank" class="project-btn">
+  View Project
+</a>
+
+    </div>
+
+    <div class="project-card">
+      <img src="data:image/webp;base64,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" alt="">
+      <h3>TRAVALLING</h3>
+      <p>High-converting responsive landing page.</p>
+      <a href="https://your-project-link.com" target="_blank" class="project-btn">
+  View Project
+</a>
+
+    </div>
+
+    <div class="project-card">
+      <img src="https://th.bing.com/th/id/OIP.TT-ZFTksg2WAc6pagbEToQHaEJ?w=298&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+      <h3>MUSICAL INSTRUMENTS</h3>
+      <p>Interactive JavaScript web app.</p>
+      <a href="https://your-project-link.com" target="_blank" class="project-btn">
+  View Project
+</a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<form class="contact-form" id="whatsappForm">
+  <input type="text" id="name" placeholder="Your Name" required>
+  <input type="email" id="email" placeholder="Your Email" required>
+  <textarea id="message" placeholder="Your Message" required></textarea>
+  <button type="submit">Send Message</button>
+</form>
+
+
+<footer>
+  <p>© 2026 Your Name. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
